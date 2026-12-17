@@ -1,0 +1,82 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{A50C5430-0F6B-417F-BB18-B79B4DBA6BBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.ValueObjects", "Domain\OnlineShop.ValueObjects\OnlineShop.ValueObjects.csproj", "{981F35B5-7781-4BF7-887F-C8AA56B78773}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.Domain", "Domain\OnlineShop.Domain\OnlineShop.Domain.csproj", "{5087FEFC-90EF-4A0F-830D-6BADA590BCBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.Domain.Repositories.Abstractions", "Domain\OnlineShop.Domain.Repositories.Abstractions\OnlineShop.Domain.Repositories.Abstractions.csproj", "{36862314-071E-4ACD-9B97-5F910B98B002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.Domain.Tests", "Domain\OnlineShop.Domain.Tests\OnlineShop.Domain.Tests.csproj", "{A4B47280-0D19-4632-9131-0E4BCFBB92B6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{64DE4A97-CE31-4449-9064-A39DB4704D91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.Application.Models", "Application\OnlineShop.Application.Models\OnlineShop.Application.Models.csproj", "{8DB1122E-88C9-4868-9388-1739CA8F7E49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.Application.Services", "Application\OnlineShop.Application.Services\OnlineShop.Application.Services.csproj", "{DF438761-9A9C-4A2C-AB9B-7D7CD01B2649}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{B4D19BF7-CE56-45D0-A6EC-08F8F8099E28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.Infrastructure.EntityFramework", "Infrastructure\OnlineShop.Infrastructure.EntityFramework\OnlineShop.Infrastructure.EntityFramework.csproj", "{DF3D3559-776C-41C9-8DE4-32D128355546}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{69760D54-1582-4C2B-863A-40C3C0091BC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.WebHost", "Presentation\OnlineShop.WebHost\OnlineShop.WebHost.csproj", "{3603441D-5788-4F22-B465-07495B99577E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{981F35B5-7781-4BF7-887F-C8AA56B78773}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{981F35B5-7781-4BF7-887F-C8AA56B78773}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{981F35B5-7781-4BF7-887F-C8AA56B78773}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{981F35B5-7781-4BF7-887F-C8AA56B78773}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5087FEFC-90EF-4A0F-830D-6BADA590BCBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5087FEFC-90EF-4A0F-830D-6BADA590BCBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5087FEFC-90EF-4A0F-830D-6BADA590BCBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5087FEFC-90EF-4A0F-830D-6BADA590BCBC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36862314-071E-4ACD-9B97-5F910B98B002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36862314-071E-4ACD-9B97-5F910B98B002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36862314-071E-4ACD-9B97-5F910B98B002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36862314-071E-4ACD-9B97-5F910B98B002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4B47280-0D19-4632-9131-0E4BCFBB92B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4B47280-0D19-4632-9131-0E4BCFBB92B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4B47280-0D19-4632-9131-0E4BCFBB92B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4B47280-0D19-4632-9131-0E4BCFBB92B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DB1122E-88C9-4868-9388-1739CA8F7E49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DB1122E-88C9-4868-9388-1739CA8F7E49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DB1122E-88C9-4868-9388-1739CA8F7E49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DB1122E-88C9-4868-9388-1739CA8F7E49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF438761-9A9C-4A2C-AB9B-7D7CD01B2649}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF438761-9A9C-4A2C-AB9B-7D7CD01B2649}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF438761-9A9C-4A2C-AB9B-7D7CD01B2649}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF438761-9A9C-4A2C-AB9B-7D7CD01B2649}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF3D3559-776C-41C9-8DE4-32D128355546}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF3D3559-776C-41C9-8DE4-32D128355546}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF3D3559-776C-41C9-8DE4-32D128355546}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF3D3559-776C-41C9-8DE4-32D128355546}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3603441D-5788-4F22-B465-07495B99577E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3603441D-5788-4F22-B465-07495B99577E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3603441D-5788-4F22-B465-07495B99577E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3603441D-5788-4F22-B465-07495B99577E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{981F35B5-7781-4BF7-887F-C8AA56B78773} = {A50C5430-0F6B-417F-BB18-B79B4DBA6BBE}
+		{5087FEFC-90EF-4A0F-830D-6BADA590BCBC} = {A50C5430-0F6B-417F-BB18-B79B4DBA6BBE}
+		{36862314-071E-4ACD-9B97-5F910B98B002} = {A50C5430-0F6B-417F-BB18-B79B4DBA6BBE}
+		{A4B47280-0D19-4632-9131-0E4BCFBB92B6} = {A50C5430-0F6B-417F-BB18-B79B4DBA6BBE}
+		{8DB1122E-88C9-4868-9388-1739CA8F7E49} = {64DE4A97-CE31-4449-9064-A39DB4704D91}
+		{DF438761-9A9C-4A2C-AB9B-7D7CD01B2649} = {64DE4A97-CE31-4449-9064-A39DB4704D91}
+		{DF3D3559-776C-41C9-8DE4-32D128355546} = {B4D19BF7-CE56-45D0-A6EC-08F8F8099E28}
+		{3603441D-5788-4F22-B465-07495B99577E} = {69760D54-1582-4C2B-863A-40C3C0091BC2}
+	EndGlobalSection
+EndGlobal
